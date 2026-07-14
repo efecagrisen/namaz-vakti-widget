@@ -31,6 +31,21 @@ En son sürümü GitHub Releases sayfasından indirebilirsiniz:
 3. **Konum Seç:** İlk açılışta il ve ilçenizi seçin
 4. **Tamam:** Widget otomatik olarak çalışmaya başlar ve Windows başlangıcına eklenir
 
+## ⚠️ Güvenlik Uyarısı
+
+Bazı antivirüs programları PyInstaller ile paketlenmiş uygulamaları yanlışlıkla virüs olarak algılayabilir (false positive). Bu uygulama %100 güvenlidir ve açık kaynak kodludur:
+
+- **VirusTotal Sonuç:** 6/70 motor şüpheli görüyor (64/70 temiz) - Bu PyInstaller için normal bir false positive oranıdır
+- **[VirusTotal Raporu](https://www.virustotal.com/gui/file/d6db0df0c0cce605887909678c7778de0cc6ebb6f28a8bee96f703731972d8e6/detection)**
+- **Kod İncelemesi:** Tüm kaynak kodlar GitHub'da açık: https://github.com/efecagrisen/namaz-vakti-widget
+- **Kendiniz Derleyebilirsiniz:** Python ile geliştiriciler için bölümdeki adımları izleyerek kendi EXE'nizi oluşturabilirsiniz
+
+Eğer antivirüs engelliyorsa:
+1. Geçici olarak antivirüs'ü devre dışı bırakın
+2. EXE'yi çalıştırın
+3. Windows Defender için "İzin ver" seçeneğini kullanın
+4. Uygulamayı "Güvenli olarak işaretle" (whitelist) seçeneğini kullanın
+
 ## 💻 Geliştiriciler İçin
 
 Python ile geliştirmek isterseniz:
