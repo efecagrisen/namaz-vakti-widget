@@ -31,7 +31,7 @@ from datetime import datetime, timedelta
 
 # ------------------ SABİTLER ------------------
 VERSION = "1.0.0"
-GITHUB_REPO = "KULLANICI/namaz-vakti-widget"  # GitHub kullanıcı adı/repo adı
+GITHUB_REPO = "efecagrisen/namaz-vakti-widget"  # GitHub kullanıcı adı/repo adı
 DIYANET_API_BASE = "https://prayertimes.api.abdus.dev/api/diyanet"
 
 BG_NEUTRAL = "#2c3440"

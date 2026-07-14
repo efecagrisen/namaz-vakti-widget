@@ -9,19 +9,20 @@ Türkiye için Diyanet İşleri Başkanlığı namaz vakitlerini gösteren, masa
 - **Geri Sayım:** Bir sonraki namaz vaktine kalan süreyi gösterir
 - **Renkli Uyarılar:**
   - 🟢 Yeşil: Vaktin ilk 1/3'ü
-  - 🟡 Sarı: Vaktin orta 1/3'ü  
+  - 🟡 Sarı: Vaktin orta 1/3'ü
   - 🔴 Kırmızı: Vaktin son 1/3'ü
   - 🔴 Yanıp Sönme: Son 10 dakika (kılınmadıysa)
 - **"Kıldım" İşaretleme:** Namazı kıldığınızı işaretleyebilirsiniz
 - **Otomatik Başlangıç:** Windows başlangıcına otomatik eklenir
 - **Konum Seçimi:** İl ve ilçe seçimi ile kolay konum ayarı
 - **Sürükle-Bırak:** Widget'ı masaüstünde istediğiniz yere taşıyabilirsiniz
+- **Otomatik Güncelleme:** Yeni sürüm çıktığında otomatik bildirim alırsınız
 
 ## 📥 İndirme
 
 En son sürümü GitHub Releases sayfasından indirebilirsiniz:
 
-**[🚀 İndir](https://github.com/KULLANICI/namaz-vakti-widget/releases/latest)**
+**[🚀 İndir](https://github.com/efecagrisen/namaz-vakti-widget/releases/latest)**
 
 ## 🚀 Kurulum
 
