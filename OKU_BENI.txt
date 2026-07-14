@@ -1,0 +1,75 @@
+NAMAZ VAKTİ WIDGET - KURULUM VE DAĞITIM REHBERİ
+=================================================
+
+SIFIRDAN BAŞLAMAK (il/ilçe'yi tekrar sorması için)
+------------------------------------------
+1. Widget çalışıyorsa kapat (✕)
+2. Win+R'a bas, şunu yaz ve Enter'a bas:  %APPDATA%\NamazVaktiWidget
+3. Açılan klasördeki config.json dosyasını sil (isterseniz tüm klasörü silebilirsiniz)
+4. Uygulamayı tekrar çalıştır - artık İl/İlçe'yi baştan soracak
+
+
+YENİ ÖZELLİKLER (v4)
+------------------------------------------
+- Vakit isimleri güncellendi: Sabah, Öğle, İkindi, Akşam, Yatsı (İmsak yerine Sabah)
+- Checkbox artık geri sayımın SAĞINDA, daha büyük, sadece "Kıldım" yazıyor
+- Üst satırda bölge adı ("Arsin/Trabzon") ve "Öğle'ye kalan" yazısı YAN YANA;
+  widget daha alçak (58px), biraz daha geniş (225px)
+- İl/ilçe listesi alınamazsa artık GERÇEK hata mesajı gösteriliyor (örn. SSL,
+  zaman aşımı, bağlantı vb.) - sorun devam ederse bu mesajı bana iletebilirsin
+- build.bat artık certifi/requests verisini exe içine gömüyor; bazı Windows
+  kurulumlarında görülen "internet var ama liste gelmiyor" sorunu genelde bu
+  eksik SSL sertifika dosyasından kaynaklanır, artık düzeltildi
+
+Önce bilmen gereken önemli nokta:
+Bu uygulamayı bir Windows .exe dosyasına çevirmek için PyInstaller'ın
+Windows üzerinde çalışması gerekiyor (Linux'ta oluşturulan exe Windows'ta
+çalışmaz). Bu yüzden aşağıdaki adımı SENİN Windows bilgisayarında bir kez
+yapman gerekiyor. Sonrasında çıkan .exe dosyasını arkadaşlarınla
+dilediğin kadar paylaşabilirsin; onların Python kurmasına gerek kalmaz.
+
+
+1) SENİN YAPMAN GEREKENLER (tek seferlik)
+------------------------------------------
+1. Python'u yükle: https://www.python.org/downloads/
+   Kurulum ekranında "Add python.exe to PATH" kutucuğunu MUTLAKA işaretle.
+
+2. namaz_vakti.py ve build.bat dosyalarını aynı klasöre koy.
+
+3. build.bat dosyasına çift tıkla.
+   - Otomatik olarak gerekli paketleri (requests, pyinstaller) kurar
+   - dist klasörü içinde NamazVaktiWidget.exe dosyasını oluşturur
+   (İlk çalıştırma birkaç dakika sürebilir, normaldir.)
+
+4. dist\NamazVaktiWidget.exe dosyası artık hazır!
+
+
+2) ARKADAŞLARININ YAPMASI GEREKEN
+------------------------------------------
+Sadece:
+1. NamazVaktiWidget.exe dosyasını senden alsınlar (WhatsApp, USB, drive vs.)
+2. Çift tıklayıp çalıştırsınlar.
+3. İlk açılışta çıkan küçük pencerede kendi İl / İlçe'lerini listeden
+   SEÇİP "Kaydet" desinler (yazma yok, sadece seçim).
+4. Widget her zaman üstte kalacak şekilde açılır, sürükleyip istedikleri
+   yere koyabilirler.
+
+Not: Windows Defender/SmartScreen ilk çalıştırmada "Tanınmayan uygulama"
+uyarısı verebilir (imzasız exe olduğu için normaldir). "Yine de çalıştır"
+seçeneğine tıklamaları yeterli.
+
+
+3) İSTEĞE BAĞLI - Windows açılışında otomatik başlatma
+------------------------------------------
+NamazVaktiWidget.exe kısayolunu şu klasöre kopyalarlarsa bilgisayar
+açılışında otomatik başlar:
+  Win+R  →  shell:startup  →  kısayolu buraya yapıştır
+
+
+SORUN GİDERME
+------------------------------------------
+- "python tanınmıyor" hatası: Python kurulumunu PATH'e eklemeden yapmışsındır,
+  Python'u kaldırıp "Add to PATH" işaretli şekilde tekrar kur.
+- Vakitler gelmiyor / "Bağlantı hatası": internet bağlantısını kontrol et,
+  yazılan il/ilçe adının doğru yazıldığından emin ol (Türkçe karakter
+  sorun olmaz).
